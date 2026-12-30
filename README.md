@@ -5,6 +5,6 @@
 * 🚀 [DevOpsCodeReviewer](https://github.com/Joeghanoe/DevOpsCodeReviewer)
 * 🎓 [BerekenCijfers](https://www.berekencijfers.nl/)
 
-## Connect
+## Find me on
 
-* [Instagram](https://www.instagram.com/jo_bhti/)
+* [Portfolio](https://www.joeghanoe.com/)
